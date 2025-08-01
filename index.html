@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forcast</title>
+    <link rel="shortcut icon"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiNXS7oOdgT3pnoZw2wuAEFvyBeyw0aex_Cg&s"
+        type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <center>
+        <h1>🌤️ Weather Forcast</h1>
+        <p>Check today's upcoming weather updates</p>
+
+        <form action="/submit.php">
+            <label for="city">Enter city:</label>
+            <input type="text" id="city" placeholder="e.g.,Kolkata">
+            <input type="submit" value="Check Weather">
+        </form>
+        <h2>Current Weather</h2>
+        <table>
+            <tr>
+                <th>Temperature</th>
+                <th>Condition</th>
+                <th>Humidity</th>
+                <th>Wind</th>
+            </tr>
+            <tr>
+                <td>30°C</td>
+                <td>Sunny</td>
+                <td>60%</td>
+                <td>12 km/h</td>
+            </tr>
+        </table>
+
+
+        <h2>3-Day Forcast</h2>
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>Temperature</th>
+                <th>Condition</th>
+            </tr>
+            <tr>
+                <td>Monday</td>
+                <td>28°C</td>
+                <td>🌤️ Partly Cloudy</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>26°C</td>
+                <td>🌧️ Rainy</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>27°C</td>
+                <td>☀️ Sunny</td>
+            </tr>
+        </table>
+        <p><em>Stay safe and carry an umbrealla if needed ☔</em></p>
+    </center>
+</body>
+
+</html>
